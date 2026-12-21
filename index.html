@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bacalados Pascual</title>
+</head>
+<body>
+    <header id="cabecera">
+        <p class="marca">Tradición · Calidad · Sabor a mar</p>
+        <h1>Bacalados Pascual</h1>
+        <p class="eslogan">Si está muy salado, no es un bacalado, no hay nada igual, como los bacalados de Pascual</p>
+    </header>
+    <nav aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#precios">Precios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <main>
+        <section id="inicio">
+            <h2>Del mar a tu mesa</h2>
+            <p>Descubre nuestra selección de bacalaos y especialidades del mar.</p>
+        </section>
+        <section id="ofertas" class="aviso">
+            <h2>Oferta especial</h2>
+            <p>Descubre nuestros lomos de selección.</p>
+        </section>
+        <section id="productos">
+            <h2>Nuestros productos</h2>
+            <!-- Las tres tarjetas reutilizan la misma clase. -->
+            <article class="tarjeta oferta">
+                <img src="imagenes/lomos.svg" alt="Ilustración de lomos de bacalao">
+                <h3>Lomos de bacalao</h3>
+                <p>Selección premium.</p>
+                <p id="precio-estrella" class="precio">19,90 €/kg</p>
+                <a class="boton" href="#contacto">Consultar</a>
+            </article>
+            <article class="tarjeta">
+                <img src="imagenes/migas.svg" alt="Ilustración de migas de bacalao">
+                <h3>Migas de bacalao</h3>
+                <p>Ideal para recetas.</p>
+                <p class="precio">12,50 €/kg</p>
+                <a class="boton" href="#contacto">Consultar</a>
+            </article>
+            <article class="tarjeta">
+                <img src="imagenes/tradicional.svg" alt="Ilustración de bacalao tradicional">
+                <h3>Bacalao tradicional</h3>
+                <p>El sabor de siempre.</p>
+                <p class="precio">16,90 €/kg</p>
+                <a class="boton" href="#contacto">Consultar</a>
+            </article>
+        </section>
+        <section class="ventajas">
+            <h2>¿Por qué elegirnos?</h2>
+            <ul>
+                <li>Productos seleccionados</li>
+                <li>Calidad artesanal</li>
+                <li>Atención personalizada</li>
+            </ul>
+        </section>
+        <section id="precios">
+            <h2>Tarifa de productos</h2>
+            <table>
+                <caption>Precios orientativos por kilogramo</caption>
+                <thead><tr><th scope="col">Producto</th><th scope="col">Precio</th></tr></thead>
+                <tbody>
+                    <tr><td>Lomos</td><td>19,90 €</td></tr>
+                    <tr><td>Migas</td><td>12,50 €</td></tr>
+                    <tr><td>Tradicional</td><td>16,90 €</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Formulario de demostración: no realiza envíos reales.</p>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" required>
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" required>
+                <label for="mensaje">Consulta</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                <button class="boton" type="reset">Limpiar formulario</button>
+            </form>
+        </section>
+        <section id="laboratorio">
+            <h2>Laboratorio CSS</h2>
+            <h3>Especificidad y cascada</h3>
+            <p>Texto normal: selector de etiqueta.</p>
+            <p class="prueba">Texto de clase: gana la última regla de clase.</p>
+            <p class="prueba" id="prueba-id">Texto con ID: gana el ID aunque aparezca antes.</p>
+            <div class="herencia">Texto del padre. <span>Este texto hereda su color y fuente.</span></div>
+            <h3>Modelo de caja</h3>
+            <div class="caja contenido">content-box: 244 px de ancho exterior sin margen.</div>
+            <div class="caja borde">border-box: 200 px de ancho exterior sin margen.</div>
+            <h3>Ampliación: capas y nesting</h3>
+            <div class="moderna"><h4>Tarjeta moderna</h4><p>Prueba a pasar el ratón.</p></div>
+        </section>
+    </main>
+    <footer><p>© 2026 Bacalados Pascual · Proyecto educativo</p></footer>
+</body>
+</html>
