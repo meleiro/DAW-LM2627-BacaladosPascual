@@ -1,0 +1,294 @@
+/* =====================================================
+   1. ESTILOS GENERALES DE LA PÁGINA
+   ===================================================== */
+
+/* Selector de etiqueta.
+   Selecciona el cuerpo del documento HTML. */
+
+body {
+
+    /* Elimina la decoración del texto del elemento body.
+
+       IMPORTANTE:
+       Esta declaración no elimina por sí sola el subrayado
+       que los navegadores aplican directamente a los enlaces.
+
+       Para ello utilizaremos posteriormente el selector a. */
+    text-decoration: none;
+
+
+    /* Establece el color de fondo general de la página
+       mediante un valor hexadecimal. */
+    background-color: #f6f2e9;
+
+
+    /* Establece la familia tipográfica del documento.
+
+       El navegador intentará utilizar las fuentes
+       en el siguiente orden:
+
+       1. Arial.
+       2. Helvetica.
+       3. Una fuente genérica de tipo sans-serif.
+
+       Las fuentes sans-serif no tienen pequeños
+       remates en los extremos de las letras.
+
+       Esta propiedad puede ser heredada por los
+       elementos descendientes del body. */
+    font-family: Arial, Helvetica, sans-serif;
+
+
+    /* Establece el tamaño base del texto en 16 píxeles.
+
+       Los elementos descendientes podrán heredar
+       este tamaño si no tienen otro definido. */
+    font-size: 16px;
+
+
+    /* Establece la altura de línea en 1.6 veces
+       el tamaño de fuente de cada elemento.
+
+       Para un texto de 16px:
+
+       16 x 1.6 = 25.6px de altura de línea.
+
+       Facilita la lectura al proporcionar espacio
+       entre las diferentes líneas de texto. */
+    line-height: 1.6;
+
+
+    /* Elimina el margen exterior que el navegador
+       aplica por defecto al elemento body.
+
+       Permite que el contenido llegue hasta los
+       límites de la ventana del navegador. */
+    margin: 0;
+}
+
+
+/* =====================================================
+   2. CABECERA DE LA PÁGINA
+   ===================================================== */
+
+/* Selector de etiqueta.
+
+   Selecciona todos los elementos header
+   que existan en el documento HTML. */
+
+header {
+
+    /* Establece un color azul claro como fondo
+       de la cabecera.
+
+       En este caso utilizamos un nombre de color
+       reconocido por CSS en lugar de un valor
+       hexadecimal. */
+    background-color: lightblue;
+}
+
+
+/* =====================================================
+   3. TÍTULO PRINCIPAL
+   ===================================================== */
+
+/* Selector de etiqueta.
+
+   Selecciona todos los títulos de primer nivel
+   representados mediante la etiqueta h1. */
+
+h1 {
+
+    /* Establece el color azul para el texto
+       del título principal. */
+    color: blue;
+
+
+    /* Establece el tamaño de fuente en 40 píxeles.
+
+       La unidad px permite establecer un tamaño
+       concreto en píxeles CSS. */
+    font-size: 40px;
+
+
+    /* Centra horizontalmente el texto del título
+       dentro de su contenedor.
+
+       No centra la caja del elemento, sino
+       el contenido en línea que contiene. */
+    text-align: center;
+}
+
+
+/* =====================================================
+   4. ENLACES
+   ===================================================== */
+
+/* Selector de etiqueta.
+
+   Selecciona todos los enlaces del documento,
+   representados mediante la etiqueta a. */
+
+a {
+
+    /* Elimina el subrayado que los navegadores
+       aplican por defecto a los enlaces.
+
+       Otros valores de text-decoration son:
+
+       underline    -> Texto subrayado.
+       overline     -> Línea superior.
+       line-through -> Texto tachado.
+       none         -> Sin decoración propia. */
+    text-decoration: none;
+
+
+    /* Establece un color gris muy oscuro
+       para el texto de los enlaces.
+
+       Sustituye el color que el navegador
+       aplica por defecto a estos elementos. */
+    color: #222222;
+}
+
+
+/* =====================================================
+   5. PÁRRAFOS
+   ===================================================== */
+
+/* Selector de etiqueta.
+
+   Selecciona todos los elementos p del documento. */
+
+p {
+
+    /* Establece el color azul oscuro para
+       el texto de los párrafos.
+
+       Si un párrafo pudiera heredar otro color
+       de su elemento padre, prevalecerá este
+       valor asignado directamente al párrafo. */
+    color: darkblue;
+}
+
+
+/* =====================================================
+   6. SELECTOR DE IDENTIFICADOR
+   ===================================================== */
+
+/* El símbolo # permite seleccionar un elemento
+   mediante su atributo id.
+
+   En este caso seleccionamos el elemento que
+   tiene asignado el identificador cabecera.
+
+   Ejemplo en HTML:
+
+   <header id="cabecera">
+
+   Un identificador debe ser único dentro
+   del documento HTML. */
+
+#cabecera {
+
+    /* Centra horizontalmente el contenido
+       en línea de la cabecera.
+
+       Esta propiedad puede ser heredada por
+       los elementos descendientes, siempre que
+       no tengan otra alineación definida. */
+    text-align: center;
+}
+
+
+/* =====================================================
+   7. SELECTOR DE CLASE
+   ===================================================== */
+
+/* El punto (.) permite seleccionar elementos
+   mediante su atributo class.
+
+   En este caso seleccionamos todos los elementos
+   que tienen asignada la clase marca.
+
+   Ejemplo en HTML:
+
+   <p class="marca">Productos de calidad</p>
+
+   A diferencia de los identificadores, una misma
+   clase puede utilizarse en varios elementos. */
+
+.marca {
+
+    /* Establece el tamaño de fuente utilizando
+       la unidad relativa rem.
+
+       La unidad rem toma como referencia el
+       tamaño de fuente del elemento raíz html.
+
+       Si el tamaño de fuente raíz es de 16px:
+
+       1.2rem = 1.2 x 16px = 19.2px.
+
+       IMPORTANTE:
+       rem no toma como referencia el tamaño
+       de fuente del elemento padre ni del body. */
+    font-size: 1.2rem;
+
+
+    /* Establece un color gris muy oscuro
+       para el texto de la marca.
+
+       Si el elemento es un párrafo con la clase
+       marca, coincidirá con dos selectores:
+
+       p       -> Selector de etiqueta.
+       .marca  -> Selector de clase.
+
+       El selector de clase tiene mayor
+       especificidad que el selector de etiqueta.
+
+       Por tanto, en este caso prevalecerá
+       el color #222222 sobre darkblue. */
+    color: #222222;
+}
+
+
+/* =====================================================
+   8. COMBINADOR DE HIJO DIRECTO
+   ===================================================== */
+
+/* El símbolo > es el combinador de hijo directo.
+
+   Este selector establece tres condiciones:
+
+   1. Debe existir un elemento main.
+   2. Debe contener un section como hijo directo.
+   3. El section debe contener un h2 como hijo directo.
+
+   Ejemplo de una estructura que cumple las condiciones:
+
+   <main>
+       <section>
+           <h2>Nuestros productos</h2>
+       </section>
+   </main>
+
+   Si existe algún elemento intermedio entre
+   main y section, o entre section y h2,
+   el selector no coincidirá. */
+
+main > section > h2 {
+
+    /* Establece un tamaño de fuente de 60 píxeles
+       únicamente para los títulos h2 que cumplen
+       las condiciones del selector.
+
+       No afecta a todos los h2 del documento. */
+    font-size: 60px;
+}
+
+
+/* =====================================================
+   FIN DE LA HOJA DE ESTILOS
+   ===================================================== */
